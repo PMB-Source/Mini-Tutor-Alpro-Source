@@ -15,7 +15,7 @@ python --version
 
 ```bash
 git clone https://github.com/PMB-Source/Mini-Tutor-Alpro-Source.git
-cd minitutor
+cd Mini-Tutor-Alpro-Source
 ```
 
 ## Jalankan Program
