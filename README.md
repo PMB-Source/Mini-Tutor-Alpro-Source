@@ -14,7 +14,7 @@ python --version
 ## Clone Repository
 
 ```bash
-git clone https://github.com/066pine/minitutor.git
+git clone https://github.com/PMB-Source/Mini-Tutor-Alpro-Source.git
 cd minitutor
 ```
 
