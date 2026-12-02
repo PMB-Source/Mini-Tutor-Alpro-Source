@@ -19,10 +19,7 @@ cd minitutor
 ```
 
 ## Jalankan Program
-
-Masuk ke folder `TUBES`, lalu jalankan file Python:
-
+ jalankan file Python:
 ```bash
-cd TUBES
 python tubes.py
 ```
